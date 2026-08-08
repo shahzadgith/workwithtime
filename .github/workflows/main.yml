@@ -1,0 +1,13 @@
+name: Schedule Jobs
+
+on:
+  schedule:
+    - cron: "20 9 8 8 *"
+
+jobs:
+  run-scripts:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Print Message
+        run: echo "Schedule of study"
